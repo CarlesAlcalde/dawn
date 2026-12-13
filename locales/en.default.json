@@ -1092,6 +1092,11 @@
         "detail_item_label": {
           "many": "{{count}} items"
         }
+      },
+      "wallets": {
+        "first_shipment_shipping_option": {
+          "many": "First shipments: {{options}}"
+        }
       }
     },
     "notices": {
