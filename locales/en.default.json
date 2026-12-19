@@ -847,6 +847,20 @@
         "recurring_totals_with_policies": {
           "first_cycles": {
             "many": "First %{count} payments of %{total_price} each"
+          },
+          "following_cycles_by_interval": {
+            "week": {
+              "many": ", then %{total_price} every %{count} weeks"
+            },
+            "year": {
+              "many": ", then %{total_price} every %{count} years"
+            },
+            "month": {
+              "many": ", then %{total_price} every %{count} months"
+            },
+            "day": {
+              "many": ", then %{total_price} every %{count} days"
+            }
           }
         },
         "recurring_total_intervals": {
@@ -866,6 +880,20 @@
         "recurring_totals_with_initial_order_shipping_discount_with_policies": {
           "first_cycles": {
             "many": ", followed by %{count} payments of %{total_price} each"
+          }
+        },
+        "recurring_totals_by_interval": {
+          "day": {
+            "many": "%{total_price} every %{count} days"
+          },
+          "week": {
+            "many": "%{total_price} every %{count} weeks"
+          },
+          "year": {
+            "many": "%{total_price} every %{count} years"
+          },
+          "month": {
+            "many": "%{total_price} every %{count} months"
           }
         }
       },
@@ -1197,6 +1225,20 @@
       },
       "discount_order_stacking": {
         "many": "Order discounts"
+      },
+      "due_after_checkout": {
+        "day": {
+          "many": "Expires {{count}} days after completing the purchase"
+        },
+        "week": {
+          "many": "Expires {{count}} weeks after completing the purchase"
+        },
+        "month": {
+          "many": "Expires {{count}} months after completing the purchase"
+        },
+        "year": {
+          "many": "Expires {{count}} years after completing the purchase"
+        }
       }
     },
     "B2B": {
@@ -1220,6 +1262,26 @@
             },
             "banner_overdue_for_single_fulfillment": {
               "many": "Payment of {{amount}} was due {{count}} days ago. {{link}}"
+            }
+          },
+          "draft": {
+            "submitted": {
+              "balance": {
+                "due_after_checkout": {
+                  "day": {
+                    "many": "You must pay the balance {{count}} days after completing the purchase."
+                  },
+                  "week": {
+                    "many": "You must pay the balance {{count}} weeks after completing the purchase."
+                  },
+                  "month": {
+                    "many": "You must pay the balance {{count}} months after completing the purchase."
+                  },
+                  "year": {
+                    "many": "You must pay the balance {{count}} years after completing the purchase."
+                  }
+                }
+              }
             }
           }
         }
